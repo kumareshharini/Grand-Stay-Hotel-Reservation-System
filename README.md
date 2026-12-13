@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Grand Stay – Hotel Reservation System
 
 A full-stack hotel reservation application developed as an internship project.
@@ -42,3 +43,7 @@ Payments are simulated for demonstration purposes. No real transactions are perf
 
 ## Project Purpose
 To demonstrate full-stack development, database integration, REST APIs, and OOP concepts.
+=======
+# Grand-Stay-Hotel-Reservation-System
+Full Stack Hotel Reservation System using HTML, CSS, JavaScript, Node.js, Express.js and SQLite.
+>>>>>>> b7b36ae0166bb0089120aa2e2eff17361ed5feb0
